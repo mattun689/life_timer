@@ -1,7 +1,8 @@
 # life_timer
 設定した日時までのカウントダウンを画面に表示する。
 
-INIファイルにて生まれと死亡日時を設定。deadlineとagelimitはdeadlineが優先される。agelimitだけでもOK
-birthday：誕生日を設定
-deadline：死亡日時を設定
-agelimit：死亡年齢を設定
+INIファイルに生まれ年（year）、月（month）、日（day）を指定
+死亡年齢（deathAge）を設定。
+死亡年齢までのカウントダウンを秒数で表示
+
+後で年齢ではなく日時指定や秒だけでなく日付指定もできるようにしたい。
